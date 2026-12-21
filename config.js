@@ -3,5 +3,5 @@
 // newTab  : true 면 새 탭에서 열기, false 면 현재 탭에서 열기
 window.SITE_LINKS = {
   a: { url: "https://npluspharmcns.github.io/sample-nplus", newTab: false },   // 앤플러스팜
-  b: { url: "https://npluspharmcns.github.io/sample-cns", newTab: false }   // 앤플러스팜 CNS
+  b: { url: "https://npluspharmcns.github.io/Sample-cns", newTab: false }   // 앤플러스팜 CNS
 };
